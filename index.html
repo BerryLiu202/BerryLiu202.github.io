@@ -3,11 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Xinzhi (Berry) Liu | Power Electronics, GaN and SiC Reliability</title>
-  <meta name="description" content="Xinzhi (Berry) Liu, power electronics engineer and Postdoctoral Research Fellow at the University of Warwick, working on GaN and SiC device reliability, converter-level test platforms, gate drive and PCB design.">
+  <title>Xinzhi (Berry) Liu | Power Electronics Engineer, GaN and SiC Hardware</title>
+  <meta name="description" content="Xinzhi (Berry) Liu, power electronics engineer at the University of Warwick. Gate drivers, multilayer power PCBs and automated pulse test systems for GaN and SiC devices, with reliability research behind them.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://berryliu202.github.io/">
+  <meta property="og:title" content="Xinzhi (Berry) Liu | Power Electronics Engineer">
+  <meta property="og:description" content="GaN and SiC test hardware, gate drive and PCB design. Projects, publications and CV.">
+  <meta property="og:image" content="https://berryliu202.github.io/assets/projects/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -19,9 +27,10 @@
       <a class="brand" href="#about">Xinzhi (Berry) Liu</a>
       <nav class="nav">
         <a href="#about" data-page="about">About</a>
-        <a href="#cv" data-page="cv">CV</a>
+        <a href="#hardware" data-page="hardware">Hardware &amp; PCB</a>
+        <a href="#research" data-page="research">R&amp;D Projects</a>
         <a href="#publications" data-page="publications">Publications</a>
-        <a href="#research" data-page="research">Research</a>
+        <a href="#cv" data-page="cv">CV</a>
       </nav>
     </div>
   </header>
@@ -32,7 +41,7 @@
       <img class="avatar" src="assets/profile.jpg" alt="Xinzhi (Berry) Liu"
            onerror="this.outerHTML='<div class=&quot;avatar-fallback&quot;>XL</div>'">
       <h1>Xinzhi (Berry) Liu</h1>
-      <p class="tagline">PhD, MIEEE<br>Power Electronics Engineer<br>GaN and SiC Device Reliability<br>University of Warwick</p>
+      <p class="tagline">PhD, MIEEE<br>Power Electronics Engineer<br>GaN and SiC Test Hardware<br>University of Warwick</p>
       <ul class="links">
         <li><i class="fa-solid fa-location-dot"></i><span>Coventry, UK</span></li>
         <li><i class="fa-solid fa-envelope"></i><a href="mailto:Xinzhi.Liu@warwick.ac.uk">Email</a></li>
@@ -50,73 +59,357 @@
       <!-- ================= ABOUT ================= -->
       <section class="page" id="page-about">
         <div class="panel hero">
-          <p class="eyebrow">Power electronics engineer · Postdoc, University of Warwick</p>
-          <h2>Making wide bandgap power devices reliable in real converters.</h2>
-          <p class="lead">I build the test hardware, gate drivers and measurement methods that show how GaN and SiC devices perform, degrade and fail under converter operating conditions, then use SPICE and TCAD to explain what the measurements show.</p>
+          <p class="eyebrow">Power electronics engineer · Test hardware · Reliability</p>
+          <h2>I build the hardware that proves wide bandgap devices are reliable.</h2>
+          <p class="lead">Gate drivers, multilayer power PCBs and automated pulse test systems for GaN and SiC devices, taken from schematic and layout through bring-up to failure analysis, with SPICE and TCAD to explain what the measurements show.</p>
           <div class="btns">
-            <a class="btn primary" href="#cv"><i class="fa-solid fa-file-lines"></i>View CV</a>
+            <a class="btn primary" href="#hardware"><i class="fa-solid fa-microchip"></i>Hardware &amp; PCB designs</a>
+            <a class="btn" href="#cv"><i class="fa-solid fa-file-lines"></i>CV</a>
             <a class="btn" href="#publications"><i class="fa-solid fa-book-open"></i>Publications</a>
-            <a class="btn" href="#research"><i class="fa-solid fa-bolt"></i>Research</a>
           </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><b>40 V to 1200 V</b><span>GaN and SiC devices tested</span></div>
+          <div class="stat"><b>4-layer</b><span>Altium power and gate-drive boards</span></div>
+          <div class="stat"><b>10 ns</b><span>STM32 pulse timing resolution</span></div>
+          <div class="stat"><b>Dual-gate</b><span>isolated drive for 650 V GaN BDS</span></div>
         </div>
 
         <div class="cards">
           <div class="card">
             <div class="icon"><i class="fa-solid fa-wave-square"></i></div>
-            <h3>Test Platforms</h3>
-            <p>Converter-level single-shot and repetitive pulse rigs: double and multi-pulse, third-quadrant conduction, short circuit, UIS and surge.</p>
+            <h3>Test Systems</h3>
+            <p>Double and multi-pulse, third-quadrant, ZVS, short circuit, UIS and surge rigs, with interlocked enclosures and MCU-timed sequences.</p>
           </div>
           <div class="card">
             <div class="icon"><i class="fa-solid fa-microchip"></i></div>
-            <h3>Device Reliability</h3>
-            <p>Dynamic R<sub>DS(on)</sub>, current collapse, C<sub>oss</sub>, threshold-voltage shift and ruggedness of p-GaN HEMTs, GITs, bidirectional GaN switches and SiC MOSFETs.</p>
+            <h3>Gate Drive and PCB</h3>
+            <p>Isolated, Kelvin-referenced gate drivers and modular motherboard and daughterboard designs with controlled gate and power loops.</p>
           </div>
           <div class="card">
-            <div class="icon"><i class="fa-solid fa-diagram-project"></i></div>
-            <h3>Hardware and Modelling</h3>
-            <p>Altium PCB and gate-drive design, STM32 pulse timing firmware, LTspice electro-thermal models and Sentaurus TCAD.</p>
+            <div class="icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3>Reliability and Analysis</h3>
+            <p>Dynamic R<sub>DS(on)</sub>, current collapse, C<sub>oss</sub>, threshold shift and failure analysis, backed by LTspice and Sentaurus TCAD.</p>
+          </div>
+        </div>
+
+        <div class="panel feature">
+          <div class="feature-img"><img loading="lazy" src="assets/projects/bds-driver-daughterboard.jpg" alt="4-layer dual-gate driver daughterboard for the 650 V GaN BDS" data-zoom></div>
+          <div class="feature-txt">
+            <span class="tag">Latest build · 2026</span>
+            <h3>Multi-function dual-gate driver and overvoltage test platform for a 650 V GaN BDS (HD-GIT)</h3>
+            <p>Two isolated, Kelvin-referenced gate channels on a socketed daughterboard, a 4-layer DUT motherboard and a four-switch auxiliary bridge that applies off-state overvoltage stress in either gate mode, then reads R<sub>ON</sub> with a ZVS pulse on the same rig.</p>
+            <a class="btn primary small" href="#hardware"><i class="fa-solid fa-arrow-right"></i>See the build</a>
           </div>
         </div>
 
         <div class="panel">
           <h2 class="section">About</h2>
-          <p><b>Xinzhi (Berry) Liu</b> is a Postdoctoral Research Fellow in the Power Electronics Reliability and Characterisation (PERC) Lab, School of Engineering, University of Warwick, working with Prof. Layi Alatise on the reliability and robustness of wide bandgap power semiconductor devices. His current work covers reverse conduction, current collapse and short-circuit ruggedness of 650 V GaN monolithic bidirectional switches, combining converter-level characterisation with device-level TCAD.</p>
-          <p>He received his PhD in Electrical Power Engineering from Universiti Putra Malaysia in 2025, including an 18-month funded research attachment at the Southern University of Science and Technology (SUSTech), Shenzhen, with Prof. Mengyuan Hua. His thesis on dynamic on-resistance and multi-pulse output capacitance extraction in Schottky p-GaN HEMTs received the IEEE CASS Malaysia Chapter Best PhD Dissertation Award 2025. He also holds an MSc in Green Technology (Energy) with Distinction from Hong Kong Baptist University.</p>
-          <p>Before his research career he worked on substation protection design and commissioning at Manitoba Hydro, Canada, which shaped how he thinks about protection, failure modes and safety margins.</p>
+          <p><b>Xinzhi (Berry) Liu</b> is a power electronics engineer and Postdoctoral Research Fellow in the Power Electronics Reliability and Characterisation (PERC) Lab, School of Engineering, University of Warwick, working with Prof. Layi Alatise. He designs and builds the gate drivers, power boards and test systems used to characterise and stress wide bandgap power devices. His current work covers 650 V GaN monolithic bidirectional switches: gate drive, reverse conduction, current collapse, overvoltage and short-circuit ruggedness.</p>
+          <p>He received his PhD in Electrical Power Engineering from Universiti Putra Malaysia in 2025, including an 18-month funded research attachment at the Southern University of Science and Technology (SUSTech), Shenzhen, with Prof. Mengyuan Hua, where he designed multilayer GaN switching boards and multi-pulse test platforms. His thesis received the IEEE CASS Malaysia Chapter Best PhD Dissertation Award 2025. He also holds an MSc in Green Technology (Energy) with Distinction from Hong Kong Baptist University.</p>
+          <p>He started his career in substation protection design and commissioning at Manitoba Hydro, Canada, which shaped how he thinks about protection, failure modes and safety margins in hardware.</p>
         </div>
 
         <div class="panel">
           <h2 class="section">Recent</h2>
           <ul class="news">
-            <li><span class="date">Nov 2026</span><span>First-author paper on a stress-dwell technique for current-collapse evaluation in bidirectional p-GaN HEMTs published (early access) in <i>IEEE Transactions on Device and Materials Reliability</i>.</span></li>
+            <li><span class="date">Dec 2026</span><span>Commissioned a multi-function dual-gate driver and overvoltage test platform for 650 V GaN bidirectional switches.</span></li>
+            <li><span class="date">Nov 2026</span><span>First-author paper on the isolated stress-dwell test system for bidirectional p-GaN HEMTs published (early access) in <i>IEEE Transactions on Device and Materials Reliability</i>.</span></li>
             <li><span class="date">Nov 2026</span><span>Co-authored paper on the group's integrated robustness test system for wide bandgap devices published (early access) in <i>IEEE JESTPE</i>.</span></li>
-            <li><span class="date">Nov 2026</span><span><i>WiPDA Europe 2026</i> paper on 1200 V GaN/IGBT and SiC/IGBT hybrid switches published in IEEE Xplore (second author).</span></li>
-            <li><span class="date">Oct 2026</span><span>Two <i>ECCE Europe 2026</i> papers published in IEEE Xplore: first author on third-quadrant dynamic on-resistance and thermal impedance of GaN e-HEMTs, and co-author on linear mode robustness of Si and SiC power MOSFETs.</span></li>
-            <li><span class="date">Sep 2026</span><span>Presented at ECCE Europe 2026, Valencia, Spain.</span></li>
+            <li><span class="date">Nov 2026</span><span>Released <a href="https://github.com/BerryLiu202/ltspice-data-reducer" target="_blank" rel="noopener">ltspice-data-reducer</a>, an open-source tool for multi-GB LTspice exports.</span></li>
+            <li><span class="date">Oct 2026</span><span>Two <i>ECCE Europe 2026</i> papers in IEEE Xplore: first author on converter-level third-quadrant testing of GaN e-HEMTs, and co-author on linear-mode robustness of Si and SiC MOSFETs.</span></li>
             <li><span class="date">Jun 2026</span><span>First-author paper on multi-pulse output capacitance extraction of p-GaN HEMTs published in <i>IEEE Transactions on Power Electronics</i>.</span></li>
-            <li><span class="date">2026</span><span>Co-authored Warwick studies on SiC MOSFET linear-mode robustness (<i>IEEE TPEL</i>) and body-diode SOA, short circuit and avalanche ruggedness (<i>IEEE TED</i>).</span></li>
             <li><span class="date">Sep 2025</span><span>Joined the University of Warwick as a Postdoctoral Research Fellow.</span></li>
             <li><span class="date">2025</span><span>Best PhD Dissertation Award, IEEE Circuits and Systems Society Malaysia Chapter.</span></li>
           </ul>
         </div>
+      </section>
 
-        <h2 class="section" style="border:none;color:#fff;text-shadow:0 1px 6px rgba(22,50,79,.45)">Selected work</h2>
+      <!-- ================= HARDWARE & PCB ================= -->
+      <section class="page" id="page-hardware">
+        <div class="panel hero">
+          <p class="eyebrow">Hardware &amp; PCB designs</p>
+          <h2 style="font-size:1.9rem">Hardware I design, build and run</h2>
+          <p class="lead">Test systems for wide bandgap power devices, from gate driver and PCB design to timing firmware, measurement and failure analysis. Each build below started from a specific engineering question.</p>
+          <div class="flow">
+            <span>Spec and SPICE</span><i class="fa-solid fa-chevron-right"></i>
+            <span>Schematic and layout</span><i class="fa-solid fa-chevron-right"></i>
+            <span>Bring-up</span><i class="fa-solid fa-chevron-right"></i>
+            <span>Automated testing</span><i class="fa-solid fa-chevron-right"></i>
+            <span>Failure analysis</span>
+          </div>
+        </div>
+
+        <!-- ---------- Flagship ---------- -->
+        <article class="panel project flagship">
+          <div class="proj-head">
+            <span class="tag">Flagship build · Warwick PERC Lab · 2026</span>
+            <h2>Multi-function dual-gate driver and overvoltage test platform for a 650 V GaN BDS (HD-GIT)</h2>
+            <div class="chips">
+              <span class="chip">Infineon IGLT65R055B2 · 650 V, 55 mΩ, TOLT</span>
+              <span class="chip">Dual-gate HD-GIT, ohmic p-GaN gates</span>
+              <span class="chip">Altium · 4-layer</span>
+              <span class="chip">LTspice</span>
+              <span class="chip">STM32G474 HRTIM</span>
+            </div>
+            <div class="kpis">
+              <div><b>2 ch</b><span>isolated, Kelvin-referenced gate channels</span></div>
+              <div><b>470 / 16 mA</b><span>peak and hold gate current</span></div>
+              <div><b>10 ns</b><span>sequence timing resolution</span></div>
+              <div><b>4-layer</b><span>socketed driver and DUT boards</span></div>
+            </div>
+          </div>
+
+          <div class="proj-grid">
+            <div class="proj-block">
+              <h3 class="sub"><i class="fa-solid fa-bullseye"></i> The problem</h3>
+              <p>Monolithic GaN bidirectional switches (BDS), commercial since 2024, replace two back-to-back transistors in T-type and Vienna legs, matrix converters, cycloconverters and solid-state breakers. Driving one needs two independently referenced gates, each with the continuous gate current an ohmic-gate (GIT) device requires. Qualifying one needs off-state overvoltage stress in either gate mode without the device ever conducting, followed by an R<sub>ON</sub> readout under the zero-voltage switching it sees in service.</p>
+            </div>
+            <div class="proj-block">
+              <h3 class="sub"><i class="fa-solid fa-screwdriver-wrench"></i> What I built</h3>
+              <ul class="tight">
+                <li>A socketed dual-channel gate-driver daughterboard that runs the device in every gate state it uses in a converter: fully off, blocking diode, conducting diode and fully on.</li>
+                <li>A 4-layer DUT motherboard, one per device, so the driver is reused while each DUT stays soldered in place.</li>
+                <li>A half-cycle UIS sequence on a four-switch auxiliary bridge, with a ZVS R<sub>ON</sub> readout on the same rig after 50 to 2000 s of recovery.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="split">
+            <figure><img loading="lazy" src="assets/projects/bds-gate-driver-schematic.jpg" alt="Dual isolated gate-driver schematic for the 650 V GaN BDS" data-zoom><figcaption>Driver schematic: two isolated channels, each referenced to its own Kelvin source.</figcaption></figure>
+            <div>
+              <h3 class="sub">Gate driver design</h3>
+              <ul class="spec">
+                <li><b>Isolation</b><span>ADuM4121-1 isolated driver plus R05P06S +6 V isolated DC/DC per gate, so G<sub>1</sub> and G<sub>2</sub> float on KS<sub>1</sub> and KS<sub>2</sub></span></li>
+                <li><b>GIT current drive</b><span>R<sub>on</sub> 20 Ω with a 1 nF speed-up capacitor sets the turn-on peak, R<sub>EZ</sub> 130 Ω sets the hold current</span></li>
+                <li><b>Negative bias, no negative rail</b><span>the speed-up capacitor pulls the gate below 0 V at turn-off for false turn-on margin</span></li>
+                <li><b>Fast turn-off</b><span>separate 4.7 Ω path with a steering diode</span></li>
+                <li><b>Protection</b><span>4.7 kΩ gate pull-down for the unpowered state and back-to-back 3.9 V Zener clamps</span></li>
+                <li><b>Layout and parasitics</b><span>gate loop routed under the package on its own Kelvin return, separated from the source-to-source power loop; on-state voltage sensed at Kelvin pins, not the power terminals</span></li>
+                <li><b>Verified in SPICE</b><span>470 mA peak and 16 mA steady-state gate current, inside the 3000 mA and 30 mA datasheet limits</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="gallery g3">
+            <figure><img loading="lazy" src="assets/projects/bds-driver-daughterboard.jpg" alt="4-layer gate-driver daughterboard render" data-zoom><figcaption>4-layer driver daughterboard: isolated DC/DC, isolated drivers, gate RC network, Zener clamps, G/KS test points.</figcaption></figure>
+            <figure><img loading="lazy" src="assets/projects/bds-stackup.jpg" alt="Socketed stack-up with gate and power loops" data-zoom><figcaption>Socketed stack-up. The G to KS loop runs under the TOLT package, kept apart from the S<sub>1</sub> to S<sub>2</sub> power loop.</figcaption></figure>
+            <figure><img loading="lazy" src="assets/projects/bds-motherboard.jpg" alt="DUT motherboard top and bottom" data-zoom><figcaption>DUT motherboard: M5 power terminals, Kelvin S<sub>1</sub> sense pins for on-state voltage, bottom-side TOLT footprint.</figcaption></figure>
+          </div>
+
+          <figure class="wide"><img loading="lazy" src="assets/projects/bds-test-bench.jpg" alt="Complete HC-UIS and ZVS test bench with labelled parts" data-zoom><figcaption>Bench: 250 µH reactor bank, auxiliary half-bridge boards on forced-air heatsinks, DC-link film capacitor and busbar, HV differential probes, gate probes and twisted-pair isolated PWM and supply leads. Sequences are generated by the STM32G474 high-resolution timer at 10 ns resolution, with current measured by a Rogowski probe.</figcaption></figure>
+
+          <div class="proj-grid">
+            <div class="proj-block">
+              <h3 class="sub"><i class="fa-solid fa-gears"></i> How the test works</h3>
+              <p>The auxiliary bridge, not the DUT, charges the inductor, so the peak current is set by the charging time and the DUT stays off for the whole event. A body diode in the DUT path passes only the first half cycle of the LC resonance, so ringing cannot drive the device into third-quadrant conduction in either gate mode. Peak voltage follows from the inductor energy and the combined output capacitance.</p>
+            </div>
+            <div class="proj-block">
+              <h3 class="sub"><i class="fa-solid fa-star"></i> Engineering highlights</h3>
+              <ul class="tight">
+                <li>Modular build: one socketed driver serves many soldered-in DUTs, so devices change without re-tuning the gate loop.</li>
+                <li>Stress and readout on one rig, removing the handling delay and contact variation of moving the device between setups.</li>
+                <li>Kelvin sensing throughout: gate drive on KS<sub>1</sub>/KS<sub>2</sub>, on-state voltage at dedicated sense pins.</li>
+                <li>Timing set in firmware, so charge time, hold, recovery and pulse width change without touching hardware.</li>
+              </ul>
+              <h3 class="sub"><i class="fa-solid fa-plug"></i> Where it applies</h3>
+              <p>T-type and Vienna legs on 800 V buses, matrix converters and cycloconverters, solid-state circuit breakers, EV chargers and PV microinverters: anywhere a GaN BDS replaces two back-to-back switches and gate control decides how it behaves under surge.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- ---------- Other builds ---------- -->
+        <h2 class="section on-sky">More builds</h2>
+        <div class="builds">
+          <article class="build">
+            <img loading="lazy" src="assets/projects/stress-dwell-cabinet.jpg" alt="Interlocked stress-dwell test cabinet" data-zoom>
+            <div class="build-txt">
+              <span class="tag">Warwick · 2026</span>
+              <h3>Isolated stress-dwell test system</h3>
+              <p>Interlocked test cabinet for bidirectional GaN HEMTs. An isolated supply applies off-state stress, then a pre-charged inductor injects a 10 µs third-quadrant pulse. Stress voltage, stress time, dwell time and pulse current are each set from the MCU.</p>
+              <ul class="tight">
+                <li>Door interlock, discharge, stop and start relay unit</li>
+                <li>Separate stress, inductor charging and logic supplies</li>
+                <li>Measured up to 42% higher conduction power after stress</li>
+              </ul>
+              <a class="ref" href="https://doi.org/10.1109/TDMR.2026.3751157" target="_blank" rel="noopener">IEEE TDMR 2026 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="build">
+            <img loading="lazy" src="assets/projects/aux-bridge-rig.jpg" alt="Auxiliary bridge test rig with reactors and driver boards" data-zoom>
+            <div class="build-txt">
+              <span class="tag">Warwick · 2025 to 2026</span>
+              <h3>Four-switch auxiliary bridge</h3>
+              <p>The reusable core behind the third-quadrant, stress-dwell and overvoltage tests. Series reactors, driven half-bridge legs, HV differential probes and an STM32 controller for sequencing, with plug-in DUT boards for each device family.</p>
+              <ul class="tight">
+                <li>One rig covers ZVS pulses, stress-dwell and HC-UIS</li>
+                <li>Became the GaN current-collapse function of the group's integrated robustness test system</li>
+              </ul>
+              <a class="ref" href="https://doi.org/10.1109/JESTPE.2026.3751357" target="_blank" rel="noopener">IEEE JESTPE 2026 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="build">
+            <img loading="lazy" src="assets/projects/sic-module-driver.jpg" alt="Isolated gate driver for a SiC half-bridge module" data-zoom>
+            <div class="build-txt">
+              <span class="tag">Warwick · 2026</span>
+              <h3>SiC half-bridge module gate driver</h3>
+              <p>Isolated gate driver that mounts directly on a SiC half-bridge power module, built for the high-current legs of the pulse test systems. Two isolated supplies, isolated driver channels, PWM inputs and gate test points for both switches, with DC+, DC− and AC bus terminals.</p>
+            </div>
+          </article>
+
+          <article class="build">
+            <img loading="lazy" src="assets/projects/gan-multipulse-board.jpg" alt="4-layer GaN multi-pulse switching board and bench" data-zoom>
+            <div class="build-txt">
+              <span class="tag">SUSTech · 2024</span>
+              <h3>4-layer GaN multi-pulse switching board</h3>
+              <p>High-frequency power stage for extracting output capacitance under repetitive switching. Dedicated GND, HV power and split VDD/GND planes, a coaxial shunt through the board in the source path, and a heat sink with TIM on the device.</p>
+              <ul class="tight">
+                <li>Separate R<sub>GON</sub> and R<sub>GOFF</sub> paths, MLCC decoupling row next to the cell</li>
+                <li>Bench: HV and auxiliary supplies, PWM generator, RL load, scope</li>
+              </ul>
+              <a class="ref" href="https://doi.org/10.1109/TPEL.2026.3651976" target="_blank" rel="noopener">IEEE TPEL 2026 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="build">
+            <img loading="lazy" src="assets/projects/gan-halfbridge-pcb.jpg" alt="GaN half-bridge PCB from layout to assembly" data-zoom>
+            <div class="build-txt">
+              <span class="tag">UPM and SUSTech · 2024</span>
+              <h3>GaN half-bridge power stage, layout to assembly</h3>
+              <p>One board taken through the full cycle: Altium layout, 3D check, assembled top and bottom. Two isolated Analog Devices gate drivers, a coaxial shunt footprint, MLCCs on both sides of the commutation loop and probe points on every key node.</p>
+            </div>
+          </article>
+
+          <article class="build">
+            <img loading="lazy" src="assets/projects/coaxial-shunt.jpg" alt="Coaxial current shunt construction and parts" data-zoom>
+            <div class="build-txt">
+              <span class="tag">Measurement</span>
+              <h3>Coaxial shunt current sensing</h3>
+              <p>A 10 mΩ coaxial shunt (SSDN-10) for nanosecond switching edges. The current returns through the coaxial body, so the flux enclosed by the sense loop is close to zero and insertion inductance is minimal. Terminated in 50 Ω at the scope, with a matching board footprint.</p>
+            </div>
+          </article>
+
+          <article class="build">
+            <img loading="lazy" src="assets/projects/gan-sync-buck.jpg" alt="GaN synchronous buck converter bench" data-zoom>
+            <div class="build-txt">
+              <span class="tag">UPM and SUSTech · 2023 to 2024</span>
+              <h3>GaN synchronous buck test bench</h3>
+              <p>Hard-switching GaN PCB, separate LC filter and bulk capacitor boards and a power resistor load, used to measure dynamic on-resistance under converter transients and to tune parasitic inductance against gate oscillation.</p>
+              <a class="ref" href="https://doi.org/10.1016/j.compeleceng.2024.109410" target="_blank" rel="noopener">CAEE 2024 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a class="ref" href="https://doi.org/10.1016/j.microrel.2023.115293" target="_blank" rel="noopener">MR 2024 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </article>
+
+          <article class="build">
+            <img loading="lazy" src="assets/projects/b1505a-setup.jpg" alt="Keysight B1505A static characterisation setup" data-zoom>
+            <div class="build-txt">
+              <span class="tag">Characterisation</span>
+              <h3>Static characterisation on a B1505A</h3>
+              <p>Keysight B1505A with HPSMU, HCSMU and Kelvin adapter, GNDU, protection adapters and a 1 kW resistor box, wired to a custom GaN DUT board through BNC. Used for I-V, threshold and leakage before and after stress.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="panel">
+          <h2 class="section">Engineering toolkit</h2>
+          <div class="kit">
+            <div><h3 class="sub">Test methods</h3><p>Double and multi-pulse · ZVS pulse · third quadrant · short circuit · UIS · surge · stress-dwell</p></div>
+            <div><h3 class="sub">Gate drive</h3><p>Isolated drivers · Kelvin referencing · GIT current drive · Zener clamping · fail-safe protection</p></div>
+            <div><h3 class="sub">PCB design</h3><p>Altium Designer · 4-layer stack-ups · loop inductance control · socketed modular boards · Ansys Q3D</p></div>
+            <div><h3 class="sub">Measurement</h3><p>Rogowski and coaxial shunt sensing · HV differential probes · Keysight B1505A · Keithley SMUs</p></div>
+            <div><h3 class="sub">Firmware and data</h3><p>STM32 HRTIM sequencing · Python instrument control · large-dataset tooling</p></div>
+            <div><h3 class="sub">Analysis</h3><p>LTspice electro-thermal models · Sentaurus TCAD · post-failure terminal mapping · X-ray inspection</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= RESEARCH ================= -->
+      <section class="page" id="page-research">
+        <div class="panel hero">
+          <p class="eyebrow">R&amp;D projects</p>
+          <h2 style="font-size:1.9rem">From device physics to converter behaviour</h2>
+          <p class="lead">Measuring wide bandgap devices the way converters actually use them, then explaining the results with models.</p>
+        </div>
+
         <div class="cards">
-          <a class="card" href="https://doi.org/10.1109/TDMR.2026.3751157" target="_blank" rel="noopener">
-            <span class="tag">IEEE TDMR 2026</span>
-            <h3>Stress-dwell current collapse</h3>
-            <p>Isolated control of off-state stress, dwell time and current pulse in bidirectional 40 V p-GaN HEMTs.</p>
-          </a>
-          <a class="card" href="https://doi.org/10.1109/TPEL.2026.3651976" target="_blank" rel="noopener">
-            <span class="tag">IEEE TPEL 2026</span>
-            <h3>Multi-pulse C<sub>oss</sub> extraction</h3>
-            <p>Output capacitance of p-GaN HEMTs under multi-pulse switching across frequencies and drain-bias stress.</p>
-          </a>
-          <a class="card" href="https://doi.org/10.1109/ECCEEUROPE67962.2026.11737951" target="_blank" rel="noopener">
-            <span class="tag">ECCE Europe 2026</span>
-            <h3>Third-quadrant R<sub>SD</sub> and Z<sub>th</sub></h3>
-            <p>Converter-level pulse testing of reverse conduction in 650 V, 150 V and bidirectional 40 V GaN e-HEMTs.</p>
-          </a>
+          <div class="card">
+            <span class="tag">Current</span>
+            <h3>Bidirectional GaN</h3>
+            <p>Gate-mode dependent overvoltage robustness, reverse conduction, current collapse and short-circuit ruggedness of 650 V monolithic bidirectional switches.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Method</span>
+            <h3>Converter-level testing</h3>
+            <p>Pulse platforms that separate the stress under test from pre-stress history and charge trapping.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Model</span>
+            <h3>SPICE and TCAD</h3>
+            <p>Electro-thermal and device models that link measured degradation to physical mechanisms.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2 class="section">Projects</h2>
+
+          <h3 class="sub">GaN bidirectional switches and third-quadrant conduction · Warwick, 2025 to present</h3>
+          <ul>
+            <li>Half-cycle UIS method that keeps a 650 V dual-gate GaN BDS off throughout overvoltage stress in either the fully-off or blocking-diode mode, with a ZVS R<sub>ON</sub> readout on the same rig.</li>
+            <li>Inductor-charged pulse test system isolating the DUT from off-state stress before pulse injection, for dynamic third-quadrant resistance and apparent thermal impedance (<a href="https://doi.org/10.1109/ECCEEUROPE67962.2026.11737951" target="_blank" rel="noopener">ECCE Europe 2026</a>).</li>
+            <li>Isolated stress-dwell technique that sets off-state stress, dwell time and current pulse independently: off-state stress raises third-quadrant conduction voltage by up to 28% and conduction power by up to 42% in a 40 V bidirectional GaN HEMT (<a href="https://doi.org/10.1109/TDMR.2026.3751157" target="_blank" rel="noopener">IEEE TDMR 2026</a>).</li>
+            <li>GaN current-collapse function of the group's integrated robustness test system (<a href="https://doi.org/10.1109/JESTPE.2026.3751357" target="_blank" rel="noopener">IEEE JESTPE 2026</a>).</li>
+            <li>Sentaurus TCAD of p-GaN HEMT structures to interpret threshold and on-resistance shifts.</li>
+          </ul>
+
+          <h3 class="sub">SiC ruggedness and hybrid switches · Warwick collaborations, 2025 to present</h3>
+          <ul>
+            <li>Linear-mode robustness of 1200 V Si and SiC MOSFETs (<a href="https://doi.org/10.1109/TPEL.2026.3715936" target="_blank" rel="noopener">IEEE TPEL</a>, <a href="https://doi.org/10.1109/ECCEEurope67962.2026.11738325" target="_blank" rel="noopener">ECCE Europe 2026</a>).</li>
+            <li>Body-diode pulsed overcurrent SOA, short circuit and avalanche ruggedness (<a href="https://doi.org/10.1109/TED.2026.3671746" target="_blank" rel="noopener">IEEE TED</a>), with GE Vernova.</li>
+            <li>1200 V GaN e-HEMT/IGBT and SiC MOSFET/IGBT hybrid switches: the GaN hybrid cut total switching loss by 24% (<a href="https://doi.org/10.1109/WiPDAEurope69886.2026.11746958" target="_blank" rel="noopener">WiPDA Europe 2026</a>).</li>
+          </ul>
+
+          <h3 class="sub">Dynamic R<sub>DS(on)</sub> and C<sub>oss</sub> in p-GaN HEMTs · UPM and SUSTech, 2022 to 2025</h3>
+          <ul>
+            <li>Multi-pulse output capacitance extraction across frequency and drain-bias stress (<a href="https://doi.org/10.1109/TPEL.2026.3651976" target="_blank" rel="noopener">IEEE TPEL 2026</a>).</li>
+            <li>SPICE-assisted dynamic on-resistance under synchronous buck transients (<a href="https://doi.org/10.1016/j.compeleceng.2024.109410" target="_blank" rel="noopener">CAEE 2024</a>) and oscillation mitigation (<a href="https://doi.org/10.1016/j.microrel.2023.115293" target="_blank" rel="noopener">MR 2024</a>).</li>
+            <li>Fail-safe protection for GaN LLC half-bridges and thermal management of surface-mount GaN.</li>
+          </ul>
+
+          <h3 class="sub">Earlier work</h3>
+          <ul>
+            <li><b>Perovskite photovoltaics</b>, HKBU and CUHK, 2021 to 2022: GLAD nanocolumn electron transport layers, rigid cells up to 21.1% PCE, flexible cells 18.9%.</li>
+            <li><b>Substation protection</b>, Manitoba Hydro, 2019 to 2020: transfer trip teleprotection and 4 kV equipment retirement.</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h2 class="section">Open tools</h2>
+          <p><a href="https://github.com/BerryLiu202/ltspice-data-reducer" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> ltspice-data-reducer</a>: shrink large LTspice transient exports by 20 to 50 times while keeping signal peaks.</p>
+        </div>
+      </section>
+
+      <!-- ================= PUBLICATIONS ================= -->
+      <section class="page" id="page-publications">
+        <div class="panel hero">
+          <p class="eyebrow">Full bibliography</p>
+          <h2 style="font-size:1.9rem">Publications</h2>
+          <p class="lead">Journal and conference papers on GaN and SiC device reliability, converter-level characterisation, and earlier work on photovoltaics and power systems.</p>
+          <div class="btns">
+            <a class="btn primary" href="https://scholar.google.com/citations?user=cK_XQhAAAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i>Google Scholar</a>
+            <a class="btn" href="https://orcid.org/0000-0002-8032-0965" target="_blank" rel="noopener"><i class="ai ai-orcid"></i>ORCID</a>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="filters" id="filters">
+            <button class="active" data-filter="all">All</button>
+            <button data-filter="first">First author</button>
+            <button data-filter="journal">Journal</button>
+            <button data-filter="conference">Conference</button>
+          </div>
+          <div id="pub-list"></div>
         </div>
       </section>
 
@@ -125,7 +418,7 @@
         <div class="panel hero">
           <p class="eyebrow">Curriculum vitae</p>
           <h2 style="font-size:1.9rem">Experience, education and skills</h2>
-          <p class="lead">A summary of my path from utility protection engineering to wide bandgap device reliability research.</p>
+          <p class="lead">From utility protection engineering to wide bandgap test hardware and reliability.</p>
           <div class="btns">
             <a class="btn primary" href="assets/cv.pdf" target="_blank"><i class="fa-solid fa-download"></i>Download CV (PDF)</a>
             <a class="btn" href="https://www.linkedin.com/in/xinzhi-liu-585a4b17b/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i>LinkedIn</a>
@@ -139,9 +432,9 @@
               <div class="tl-head"><span class="tl-role">Postdoctoral Research Fellow</span><span class="tl-when">Sep 2025 to present</span></div>
               <div class="tl-where">PERC Lab, School of Engineering, University of Warwick, UK</div>
               <ul>
+                <li>Designed a dual-channel isolated gate driver and 4-layer socketed DUT motherboard for the 650 V dual-gate GaN bidirectional switch, and a half-cycle UIS test sequence with an on-rig ZVS R<sub>ON</sub> readout.</li>
                 <li>Built a converter-level third-quadrant test platform for 40 to 650 V GaN devices, free of prior off-state voltage stress: reverse-conduction voltage 8% to 35% above datasheet values, and trapping inflates apparent thermal impedance by up to 7 times (ECCE Europe 2026).</li>
-                <li>Developed an isolated stress-dwell technique for stress-history-dependent current collapse in bidirectional GaN HEMTs (IEEE TDMR 2026), now part of the group's integrated robustness test system (IEEE JESTPE 2026).</li>
-                <li>Lead test-platform development for 650 V dual-gate GaN bidirectional switches: multi-board Altium adapter with dual isolated, Kelvin-referenced gate drivers for short-circuit, UIS and surge testing, and a repetitive ZVS pulse platform.</li>
+                <li>Developed an isolated stress-dwell test system for stress-history-dependent current collapse in bidirectional GaN HEMTs (IEEE TDMR 2026), now part of the group's integrated robustness test system (IEEE JESTPE 2026).</li>
                 <li>Contribute to group studies on 1200 V SiC linear-mode robustness, SiC short-circuit and avalanche ruggedness (with GE Vernova) and 1200 V GaN/IGBT and SiC/IGBT hybrid switches.</li>
                 <li>UKRI-funded project <i>Circular Microgrids</i> (UKRI-320).</li>
               </ul>
@@ -210,7 +503,7 @@
           <h3 class="sub">Power electronics and test</h3>
           <div class="chips"><span class="chip">Double and multi-pulse testing</span><span class="chip">Dynamic R<sub>DS(on)</sub> and C<sub>oss</sub></span><span class="chip">Reverse conduction</span><span class="chip">Short circuit, UIS, surge</span><span class="chip">Gate drive and protection</span><span class="chip">Buck and LLC converters</span></div>
           <h3 class="sub">Instruments</h3>
-          <div class="chips"><span class="chip">Keysight B1505B</span><span class="chip">Keithley 2651A / 2602B SMUs</span><span class="chip">HV differential probes</span><span class="chip">Rogowski current sensing</span><span class="chip">Power analysers</span></div>
+          <div class="chips"><span class="chip">Keysight B1505A</span><span class="chip">Keithley 2651A / 2602B SMUs</span><span class="chip">HV differential probes</span><span class="chip">Rogowski current sensing</span><span class="chip">Coaxial shunts</span><span class="chip">Power analysers</span></div>
           <h3 class="sub">Design and simulation</h3>
           <div class="chips"><span class="chip">Altium Designer</span><span class="chip">OrCAD / Cadence</span><span class="chip">LTspice</span><span class="chip">SIMPLIS</span><span class="chip">MATLAB/Simulink</span><span class="chip">Sentaurus TCAD</span><span class="chip">Ansys Q3D / Maxwell</span><span class="chip">COMSOL</span></div>
           <h3 class="sub">Programming</h3>
@@ -220,96 +513,43 @@
         </div>
       </section>
 
-      <!-- ================= PUBLICATIONS ================= -->
-      <section class="page" id="page-publications">
-        <div class="panel hero">
-          <p class="eyebrow">Full bibliography</p>
-          <h2 style="font-size:1.9rem">Publications</h2>
-          <p class="lead">Journal and conference papers on GaN and SiC device reliability, converter-level characterisation, and earlier work on photovoltaics and power systems.</p>
-          <div class="btns">
-            <a class="btn primary" href="https://scholar.google.com/citations?user=cK_XQhAAAAAJ" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i>Google Scholar</a>
-            <a class="btn" href="https://orcid.org/0000-0002-8032-0965" target="_blank" rel="noopener"><i class="ai ai-orcid"></i>ORCID</a>
-          </div>
+      <!-- ================= VISITORS (shown on every tab) ================= -->
+      <section class="visitors" id="visitors" aria-label="Visitors">
+        <div class="v-head">
+          <span class="v-dot"></span><span class="v-title">Visitor telemetry</span>
+          <span class="v-clock" id="v-clock"></span>
         </div>
-        <div class="panel">
-          <div class="filters" id="filters">
-            <button class="active" data-filter="all">All</button>
-            <button data-filter="first">First author</button>
-            <button data-filter="journal">Journal</button>
-            <button data-filter="conference">Conference</button>
+        <div class="v-body">
+          <div class="v-globe" id="globe"><div class="v-fallback">Loading globe…</div></div>
+          <div class="v-side">
+            <div class="v-stat">
+              <span class="v-label">Home base</span>
+              <span class="v-val">Coventry, UK</span>
+              <span class="v-sub">52.38° N, 1.56° W</span>
+            </div>
+            <div class="v-stat" id="v-you" hidden>
+              <span class="v-label">Your signal</span>
+              <span class="v-val" id="v-you-loc"></span>
+              <span class="v-sub" id="v-you-dist"></span>
+            </div>
+            <!-- MapMyVisitors keeps the all-time visitor log. To switch it on:
+                 1) create a free Map widget at https://mapmyvisitors.com (dark colours suit this panel)
+                 2) copy the value after "d=" in your embed code
+                 3) paste it between the quotes of data-code below -->
+            <div class="v-stat v-history" id="v-history" data-code="" hidden>
+              <span class="v-label">All visitors</span>
+              <div id="mmv-slot"></div>
+            </div>
+            <p class="v-note">Your approximate location is estimated in your browser to draw the link and is not stored by this site.</p>
           </div>
-          <div id="pub-list"></div>
-        </div>
-      </section>
-
-      <!-- ================= RESEARCH ================= -->
-      <section class="page" id="page-research">
-        <div class="panel hero">
-          <p class="eyebrow">Research</p>
-          <h2 style="font-size:1.9rem">From device physics to converter behaviour</h2>
-          <p class="lead">Measuring wide bandgap devices the way converters actually use them, then explaining the results with models.</p>
-        </div>
-
-        <div class="cards">
-          <div class="card">
-            <span class="tag">Current</span>
-            <h3>Bidirectional GaN</h3>
-            <p>Reverse conduction, current collapse and short-circuit ruggedness of 650 V monolithic bidirectional switches.</p>
-          </div>
-          <div class="card">
-            <span class="tag">Method</span>
-            <h3>Converter-level testing</h3>
-            <p>Pulse platforms that separate the stress under test from pre-stress history and charge trapping.</p>
-          </div>
-          <div class="card">
-            <span class="tag">Model</span>
-            <h3>SPICE and TCAD</h3>
-            <p>Electro-thermal and device models that link measured degradation to physical mechanisms.</p>
-          </div>
-        </div>
-
-        <div class="panel">
-          <h2 class="section">Projects</h2>
-
-          <h3 class="sub">GaN bidirectional switches and third-quadrant conduction · Warwick, 2025 to present</h3>
-          <ul>
-            <li>Inductor-charged pulse test system isolating the DUT from off-state stress before pulse injection, for dynamic third-quadrant resistance and apparent thermal impedance (<a href="https://doi.org/10.1109/ECCEEUROPE67962.2026.11737951" target="_blank" rel="noopener">ECCE Europe 2026</a>).</li>
-            <li>Isolated stress-dwell technique that sets off-state stress, dwell time and current pulse independently: off-state stress raises third-quadrant conduction voltage by up to 28% and conduction power by up to 42% in a 40 V bidirectional GaN HEMT (<a href="https://doi.org/10.1109/TDMR.2026.3751157" target="_blank" rel="noopener">IEEE TDMR 2026</a>).</li>
-            <li>GaN current-collapse function of the group's integrated robustness test system (<a href="https://doi.org/10.1109/JESTPE.2026.3751357" target="_blank" rel="noopener">IEEE JESTPE 2026</a>).</li>
-            <li>Repetitive ZVS and short-circuit testing of 650 V single and dual gate bidirectional GaN, with custom adapter PCBs and STM32 gate sequencing.</li>
-            <li>Sentaurus TCAD of p-GaN HEMT structures to interpret threshold and on-resistance shifts.</li>
-          </ul>
-
-          <h3 class="sub">SiC ruggedness and hybrid switches · Warwick collaborations, 2025 to present</h3>
-          <ul>
-            <li>Linear-mode robustness of 1200 V Si and SiC MOSFETs (<a href="https://doi.org/10.1109/TPEL.2026.3715936" target="_blank" rel="noopener">IEEE TPEL</a>, <a href="https://doi.org/10.1109/ECCEEurope67962.2026.11738325" target="_blank" rel="noopener">ECCE Europe 2026</a>).</li>
-            <li>Body-diode pulsed overcurrent SOA, short circuit and avalanche ruggedness (<a href="https://doi.org/10.1109/TED.2026.3671746" target="_blank" rel="noopener">IEEE TED</a>), with GE Vernova.</li>
-            <li>1200 V GaN e-HEMT/IGBT and SiC MOSFET/IGBT hybrid switches: the GaN hybrid cut total switching loss by 24% (<a href="https://doi.org/10.1109/WiPDAEurope69886.2026.11746958" target="_blank" rel="noopener">WiPDA Europe 2026</a>).</li>
-          </ul>
-
-          <h3 class="sub">Dynamic R<sub>DS(on)</sub> and C<sub>oss</sub> in p-GaN HEMTs · UPM and SUSTech, 2022 to 2025</h3>
-          <ul>
-            <li>Multi-pulse output capacitance extraction across frequency and drain-bias stress (<a href="https://doi.org/10.1109/TPEL.2026.3651976" target="_blank" rel="noopener">IEEE TPEL 2026</a>).</li>
-            <li>SPICE-assisted dynamic on-resistance under synchronous buck transients (<a href="https://doi.org/10.1016/j.compeleceng.2024.109410" target="_blank" rel="noopener">CAEE 2024</a>) and oscillation mitigation (<a href="https://doi.org/10.1016/j.microrel.2023.115293" target="_blank" rel="noopener">MR 2024</a>).</li>
-            <li>Fail-safe protection for GaN LLC half-bridges and thermal management of surface-mount GaN.</li>
-          </ul>
-
-          <h3 class="sub">Earlier work</h3>
-          <ul>
-            <li><b>Perovskite photovoltaics</b>, HKBU and CUHK, 2021 to 2022: GLAD nanocolumn electron transport layers, rigid cells up to 21.1% PCE, flexible cells 18.9%.</li>
-            <li><b>Substation protection</b>, Manitoba Hydro, 2019 to 2020: transfer trip teleprotection and 4 kV equipment retirement.</li>
-          </ul>
-        </div>
-
-        <div class="panel">
-          <h2 class="section">Open tools</h2>
-          <p><a href="https://github.com/BerryLiu202/ltspice-data-reducer" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> ltspice-data-reducer</a>: shrink large LTspice transient exports by 20 to 50 times while keeping signal peaks.</p>
         </div>
       </section>
     </main>
   </div>
 
-  <footer>© 2026 Xinzhi (Berry) Liu · Background is an original illustration</footer>
+  <footer>Xinzhi (Berry) Liu</footer>
+
+  <div class="lightbox" id="lightbox" hidden><img alt=""><p></p></div>
 
   <script>
     // ---------- publications (edit here to add new papers) ----------
@@ -378,6 +618,108 @@
     window.addEventListener("hashchange", show);
     renderPubs("all");
     show();
+
+    // ---------- image lightbox ----------
+    const lb = document.getElementById("lightbox");
+    document.addEventListener("click", e => {
+      const img = e.target.closest("img[data-zoom]");
+      if (img) {
+        lb.querySelector("img").src = img.src;
+        const cap = img.closest("figure")?.querySelector("figcaption");
+        lb.querySelector("p").innerHTML = cap ? cap.innerHTML : img.alt;
+        lb.hidden = false;
+      } else if (e.target.closest("#lightbox")) { lb.hidden = true; }
+    });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") lb.hidden = true; });
+
+    // ---------- visitor telemetry ----------
+    (function () {
+      const HOME = { lat: 52.3793, lng: -1.5615, label: "Coventry" };
+      const clock = document.getElementById("v-clock");
+      const tick = () => clock.textContent = "Coventry " + new Date().toLocaleTimeString("en-GB", { timeZone: "Europe/London", hour: "2-digit", minute: "2-digit" });
+      tick(); setInterval(tick, 30000);
+
+      // MapMyVisitors counter (only if a widget code has been set)
+      const hist = document.getElementById("v-history");
+      const code = (hist.dataset.code || "").trim();
+      if (code) {
+        const s = document.createElement("script");
+        s.id = "mapmyvisitors";
+        s.src = "https://mapmyvisitors.com/map.js?d=" + encodeURIComponent(code) + "&cl=0b1a33&w=a";
+        document.getElementById("mmv-slot").appendChild(s);
+        hist.hidden = false;
+      }
+
+      const km = (a, b) => {
+        const r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLng = (b.lng - a.lng) * r;
+        const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLng / 2) ** 2;
+        return 2 * 6371 * Math.asin(Math.sqrt(h));
+      };
+      const loadScript = src => new Promise((ok, no) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+      const locate = () => fetch("https://get.geojs.io/v1/ip/geo.json").then(r => r.json())
+        .then(g => ({ lat: +g.latitude, lng: +g.longitude, city: g.city || "", country: g.country || "" }))
+        .catch(() => null);
+
+      async function start() {
+        const el = document.getElementById("globe");
+        try {
+          await Promise.all([
+            loadScript("https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"),
+            loadScript("https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js")
+          ]);
+          const topo = await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json").then(r => r.json());
+          const countries = topojson.feature(topo, topo.objects.countries).features;
+          // drop zero-area rings in the source data (they break hex tiling)
+          const okRing = ring => new Set(ring.map(pt => pt.join(","))).size >= 3;
+          countries.forEach(f => { if (f.geometry && f.geometry.type === "MultiPolygon") f.geometry.coordinates = f.geometry.coordinates.filter(poly => okRing(poly[0])); });
+          el.innerHTML = "";
+          const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+          const g = Globe({ animateIn: !reduce })(el)
+            .backgroundColor("rgba(0,0,0,0)")
+            .width(el.clientWidth).height(el.clientHeight)
+            .showAtmosphere(true).atmosphereColor("#3fa9ff").atmosphereAltitude(0.2)
+            .hexPolygonsData(countries).hexPolygonResolution(3).hexPolygonMargin(0.42)
+            .hexPolygonUseDots(true).hexPolygonColor(() => "rgba(150,205,255,0.85)")
+            .pointsData([HOME]).pointLat("lat").pointLng("lng").pointAltitude(0.03).pointRadius(0.5).pointColor(() => "#ffb347")
+            .ringsData([HOME]).ringLat("lat").ringLng("lng").ringColor(() => t => `rgba(255,179,71,${1 - t})`)
+            .ringMaxRadius(5).ringPropagationSpeed(2.5).ringRepeatPeriod(1100)
+            .labelsData([HOME]).labelLat("lat").labelLng("lng").labelText("label").labelSize(1.4)
+            .labelDotRadius(0).labelColor(() => "#ffe2b8").labelAltitude(0.035).labelResolution(3);
+          g.globeMaterial().color.set("#0a1f3d");
+          g.globeMaterial().emissive.set("#06142a");
+          g.globeMaterial().shininess = 8;
+          const ctl = g.controls();
+          ctl.enableZoom = false; ctl.autoRotate = !reduce; ctl.autoRotateSpeed = 0.55;
+          g.pointOfView({ lat: 38, lng: 5, altitude: 1.7 }, 0);
+          new ResizeObserver(() => g.width(el.clientWidth).height(el.clientHeight)).observe(el);
+
+          const you = await locate();
+          if (you && isFinite(you.lat) && isFinite(you.lng)) {
+            const d = km(you, HOME);
+            document.getElementById("v-you-loc").textContent = [you.city, you.country].filter(Boolean).join(", ") || "Unknown";
+            document.getElementById("v-you-dist").textContent = d < 30 ? "Right here in the Midlands" : Math.round(d).toLocaleString("en-GB") + " km to Coventry";
+            document.getElementById("v-you").hidden = false;
+            const pts = [HOME, { ...you, label: "You" }];
+            g.pointsData(pts).ringsData(pts).labelsData(pts)
+             .pointColor(p => p === HOME ? "#ffb347" : "#5ad1ff")
+             .ringColor(p => p === HOME ? (t => `rgba(255,179,71,${1 - t})`) : (t => `rgba(90,209,255,${1 - t})`))
+             .labelColor(p => p === HOME ? "#ffe2b8" : "#cdeeff");
+            if (d >= 30) {
+              g.arcsData([{ startLat: you.lat, startLng: you.lng, endLat: HOME.lat, endLng: HOME.lng }])
+               .arcColor(() => ["#5ad1ff", "#ffb347"]).arcStroke(0.7)
+               .arcDashLength(0.45).arcDashGap(0.18).arcDashAnimateTime(2200).arcAltitudeAutoScale(0.45);
+              g.pointOfView({ lat: (you.lat + HOME.lat) / 2 + 8, lng: (you.lng + HOME.lng) / 2, altitude: Math.min(2.2, 1.35 + d / 14000) }, 1800);
+            }
+          }
+        } catch (err) {
+          el.innerHTML = '<div class="v-fallback">The 3D globe needs WebGL, which is not available in this browser.</div>';
+        }
+      }
+
+      // only load the 3D libraries when the panel scrolls into view
+      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); start(); } }, { rootMargin: "300px" });
+      io.observe(document.getElementById("visitors"));
+    })();
   </script>
 </body>
 </html>
